@@ -1,0 +1,5 @@
+# personal-toolkit uses only Python standard library modules.
+# No external dependencies required.
+#
+# Optional: install pytest for running tests.
+# pytest>=7.0
